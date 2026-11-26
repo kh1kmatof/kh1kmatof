@@ -1,12 +1,13 @@
-# 👋 Hi there, I'm Nodir
+# 👋 Hi there, I'm Nodir Khikmatov (`@kh1kmatof`)
 
 <img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation" />
 
 ### 👨‍💻 About Me
-- 🔭 I'm **Nodir**, a **Frontend Developer** focused on building clean and responsive web applications
+- 🔭 I'm **Nodir Khikmatov** (**kh1kmatof**), a **Frontend Developer** focused on building clean and responsive web applications
 - 💻 Mainly working with **Vue 3**, **Pinia**, **JavaScript**, and **Python**
 - 🚀 Deploying and hosting web projects on **Vercel**
-- 📫 Connect with me: **[Telegram](https://t.me/kh1kmatof)** | **[LinkedIn](https://www.linkedin.com/in/kh1kmatof/)**
+- 🌐 Official Hub: **[kh1kmatof.github.io](https://kh1kmatof.github.io)**
+- 📫 Connect with **kh1kmatof**: **[LinkedIn](https://www.linkedin.com/in/kh1kmatof/)** | **[Telegram](https://t.me/kh1kmatof)** | **[Instagram](https://www.instagram.com/kh1kmatof/)** | **[Threads](https://www.threads.net/@kh1kmatof)** | **[X (Twitter)](https://x.com/kh1kmatof)** | **[WhatsApp](https://wa.me/998777120719)**
 
 <br clear="right"/>
 
